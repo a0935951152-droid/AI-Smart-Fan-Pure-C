@@ -17,3 +17,12 @@ assets/
 *.wav
 *.mp3
 *.log
+logs/
+err.txt
+
+# CMake 建置產物
+build/
+
+# 第三方函式庫二進位 (.so)，標頭檔仍保留於專案根目錄供編譯
+ort_lib/
+vosk_lib/

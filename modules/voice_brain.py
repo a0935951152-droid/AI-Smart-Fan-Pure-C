@@ -4,7 +4,7 @@ from faster_whisper import WhisperModel
 from llama_cpp import Llama
 
 class VoiceBrain:
-    def __init__(self, whisper_model="tiny", 
+    def __init__(self, whisper_model="/home/test/Fan_0415/model/whisper-small-zh_tw-ct2",
                  gguf_path="weights/qwen/qwen2.5-0.5b-instruct-q8_0.gguf"):
         print("==================================================")
         print(f"👂 [Voice] 正在載入耳朵 ({whisper_model})...")
